@@ -146,4 +146,4 @@ streamlit run app.py
 ---
 
 ## 👤 Author
-* **Your Name** — [GitHub Profile](https://github.com/YOUR_USERNAME)
+* **Your Name** — [GitHub Profile](https://github.com/domaamohamed00-ui/ECG-CAE-BiLSTM-Attention)
